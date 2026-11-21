@@ -12,6 +12,14 @@ matching `ghcr.io/honzaprikryl/tradenza` image. See
 
 ## [Unreleased]
 
+### Added
+
+- **Hourly P&L widget.** A new dashboard widget shows net P&L bucketed by hour of
+  day, so you can see your best and worst trading hours at a glance. Uses the
+  already-computed per-hour aggregation; the tooltip adds trade count and win
+  rate per hour. Available in the widget palette and included in the default
+  layout.
+
 ### Fixed
 
 - **Criteria could be written before any setup existed.** They could never score

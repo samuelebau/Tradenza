@@ -29,6 +29,7 @@ export const DEFAULT_LAYOUT: DashboardLayout = {
     w('m-calendar', 'calendar', 2, 2, { stats: ['netPnl', 'trades', 'winRate'] }),
     w('m-time', 'time-performance', 1),
     w('m-duration', 'duration-performance', 1),
+    w('m-hourly', 'hourly-performance', 1),
   ],
 }
 

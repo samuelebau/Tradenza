@@ -21,6 +21,7 @@ export type MainWidgetType =
   | 'net-daily-pnl'
   | 'time-performance'
   | 'duration-performance'
+  | 'hourly-performance'
   | 'calendar'
   | 'top-symbols'
   | 'adherence'

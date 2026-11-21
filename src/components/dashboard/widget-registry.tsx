@@ -15,6 +15,7 @@ import {
   Gauge,
   BarChart3,
   Clock,
+  Clock4,
   Timer,
   CalendarDays,
   Trophy,
@@ -29,6 +30,7 @@ import PerformanceWidget from './widgets/PerformanceWidget'
 import CalendarWidget from './widgets/CalendarWidget'
 import TopSymbolsWidget from './widgets/TopSymbolsWidget'
 import AdherenceWidget from './widgets/AdherenceWidget'
+import HourlyPerformanceWidget from './widgets/HourlyPerformanceWidget'
 
 export interface WidgetDef {
   type: WidgetType
@@ -82,6 +84,7 @@ export const WIDGET_REGISTRY: Record<WidgetType, WidgetDef> = {
   'net-daily-pnl': def('net-daily-pnl', 'main', BarChart3, NetDailyPnlWidget, [1, 1, 3]),
   'time-performance': def('time-performance', 'main', Clock, PerformanceWidget, [1, 1, 2]),
   'duration-performance': def('duration-performance', 'main', Timer, PerformanceWidget, [1, 1, 2]),
+  'hourly-performance': def('hourly-performance', 'main', Clock4, HourlyPerformanceWidget, [1, 1, 2]),
   calendar: def('calendar', 'main', CalendarDays, CalendarWidget, [2, 2, 2], 2),
   'top-symbols': def('top-symbols', 'main', Trophy, TopSymbolsWidget, [1, 1, 2]),
   adherence: def('adherence', 'main', Gauge, AdherenceWidget, [1, 1, 2]),

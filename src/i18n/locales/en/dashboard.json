@@ -4,6 +4,8 @@
   "noData": "No data",
   "seriesCumulative": "Cumulative",
   "seriesNetPnl": "Net P&L",
+  "seriesTrades": "Trades",
+  "seriesWinRate": "Win rate",
   "viewMyDay": "View my day",
   "templateDialog": {
     "nameLabel": "Template name",
@@ -179,6 +181,10 @@
     "duration-performance": {
       "label": "Trade duration performance",
       "description": "Performance by trade duration"
+    },
+    "hourly-performance": {
+      "label": "Hourly P&L",
+      "description": "Net P&L by hour of day — see your best and worst trading hours"
     },
     "calendar": {
       "label": "Calendar",
