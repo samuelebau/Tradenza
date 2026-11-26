@@ -87,9 +87,12 @@ const realMiddleware = clerkMiddleware(async (auth, request) => {
   return applyCsp(request)
 })
 
-export default function middleware(request: import('next/server').NextRequest) {
+export default function middleware(
+  request: import('next/server').NextRequest,
+  event: import('next/server').NextFetchEvent,
+) {
   if (AUTH_DISABLED) return applyCsp(request)
-  return realMiddleware(request)
+  return realMiddleware(request, event)
 }
 
 export const config = {
