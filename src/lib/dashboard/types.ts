@@ -54,7 +54,7 @@ export const MAIN_ROW_HEIGHT = 'clamp(20rem, 34vh, 23.5rem)'
 export const ZONE_CONFIG = {
   top: {
     minWidgets: 3,
-    maxWidgets: 5,
+    maxWidgets: 15,
     columns: 5,
   },
   main: {
